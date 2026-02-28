@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "+wSJXKC/o4E=",
+  "success": true,
+  "projectFilePath": "C:\\Teltonika Device POC\\Fleet.Infrastructure\\Fleet.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rashmi Sachan\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\Rashmi Sachan\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\Rashmi Sachan\\.nuget\\packages\\npgsql\\10.0.1\\npgsql.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

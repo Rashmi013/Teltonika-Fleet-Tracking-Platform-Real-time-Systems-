@@ -1,0 +1,428 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Teltonika Device POC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Workers\\GeofenceWorker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Workers\\GeofenceWorker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Workers\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Workers\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Workers\\Fleet.Workers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Workers\\Fleet.Workers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Workers\\DbBatchWorker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Workers\\DbBatchWorker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.TcpListener\\TeltonikaTcpService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.TcpListener\\TeltonikaTcpService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.TcpListener\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.TcpListener\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.TcpListener\\Fleet.TcpListener.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.TcpListener\\Fleet.TcpListener.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.SignalR\\SignalRExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.SignalR\\SignalRExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.SignalR\\IFleetBroadcaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.SignalR\\IFleetBroadcaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.SignalR\\FleetHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.SignalR\\FleetHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.SignalR\\Fleet.SignalR.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.SignalR\\Fleet.SignalR.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.SignalR\\FileBroadcaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.SignalR\\FileBroadcaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Processing\\Fleet.Processing.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Processing\\Fleet.Processing.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Processing\\Crc16.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Processing\\Crc16.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Processing\\Code8Parser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Processing\\Code8Parser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Infrastructure\\IGpsRepository.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Infrastructure\\IGpsRepository.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Infrastructure\\GpsRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Infrastructure\\GpsRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Infrastructure\\Fleet.Infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Infrastructure\\Fleet.Infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Domain\\GpsRecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Domain\\GpsRecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Domain\\Fleet.Domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Domain\\Fleet.Domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Domain\\AvlRecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Domain\\AvlRecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Api\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Api\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Api\\Fleet.Api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Api\\Fleet.Api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Teltonika Device POC\\Fleet.Api\\Controller\\FleetController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Fleet.Api\\Controller\\FleetController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Fleet.TcpListener.csproj",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.TcpListener\\Fleet.TcpListener.csproj",
+              "RelativeDocumentMoniker": "Fleet.TcpListener\\Fleet.TcpListener.csproj",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.TcpListener\\Fleet.TcpListener.csproj",
+              "RelativeToolTip": "Fleet.TcpListener\\Fleet.TcpListener.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T06:39:38.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.TcpListener\\Program.cs",
+              "RelativeDocumentMoniker": "Fleet.TcpListener\\Program.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.TcpListener\\Program.cs",
+              "RelativeToolTip": "Fleet.TcpListener\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:39:52.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TeltonikaTcpService.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.TcpListener\\TeltonikaTcpService.cs",
+              "RelativeDocumentMoniker": "Fleet.TcpListener\\TeltonikaTcpService.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.TcpListener\\TeltonikaTcpService.cs",
+              "RelativeToolTip": "Fleet.TcpListener\\TeltonikaTcpService.cs",
+              "ViewState": "AgIAAFAAAAAALjMzMzMLwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:40:57.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DbBatchWorker.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Workers\\DbBatchWorker.cs",
+              "RelativeDocumentMoniker": "Fleet.Workers\\DbBatchWorker.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Workers\\DbBatchWorker.cs",
+              "RelativeToolTip": "Fleet.Workers\\DbBatchWorker.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAAE4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:43:37.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Fleet.Workers.csproj",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Workers\\Fleet.Workers.csproj",
+              "RelativeDocumentMoniker": "Fleet.Workers\\Fleet.Workers.csproj",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Workers\\Fleet.Workers.csproj",
+              "RelativeToolTip": "Fleet.Workers\\Fleet.Workers.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T06:43:40.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Workers\\Program.cs",
+              "RelativeDocumentMoniker": "Fleet.Workers\\Program.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Workers\\Program.cs",
+              "RelativeToolTip": "Fleet.Workers\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:43:56.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GeofenceWorker.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Workers\\GeofenceWorker.cs",
+              "RelativeDocumentMoniker": "Fleet.Workers\\GeofenceWorker.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Workers\\GeofenceWorker.cs",
+              "RelativeToolTip": "Fleet.Workers\\GeofenceWorker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:57:53.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SignalRExtensions.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.SignalR\\SignalRExtensions.cs",
+              "RelativeDocumentMoniker": "Fleet.SignalR\\SignalRExtensions.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.SignalR\\SignalRExtensions.cs",
+              "RelativeToolTip": "Fleet.SignalR\\SignalRExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:37:47.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IFleetBroadcaster.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.SignalR\\IFleetBroadcaster.cs",
+              "RelativeDocumentMoniker": "Fleet.SignalR\\IFleetBroadcaster.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.SignalR\\IFleetBroadcaster.cs",
+              "RelativeToolTip": "Fleet.SignalR\\IFleetBroadcaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:35:25.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FleetHub.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.SignalR\\FleetHub.cs",
+              "RelativeDocumentMoniker": "Fleet.SignalR\\FleetHub.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.SignalR\\FleetHub.cs",
+              "RelativeToolTip": "Fleet.SignalR\\FleetHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T04:55:57.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Fleet.SignalR.csproj",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.SignalR\\Fleet.SignalR.csproj",
+              "RelativeDocumentMoniker": "Fleet.SignalR\\Fleet.SignalR.csproj",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.SignalR\\Fleet.SignalR.csproj",
+              "RelativeToolTip": "Fleet.SignalR\\Fleet.SignalR.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T06:33:51.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FileBroadcaster.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.SignalR\\FileBroadcaster.cs",
+              "RelativeDocumentMoniker": "Fleet.SignalR\\FileBroadcaster.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.SignalR\\FileBroadcaster.cs",
+              "RelativeToolTip": "Fleet.SignalR\\FileBroadcaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:36:11.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Fleet.Processing.csproj",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Processing\\Fleet.Processing.csproj",
+              "RelativeDocumentMoniker": "Fleet.Processing\\Fleet.Processing.csproj",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Processing\\Fleet.Processing.csproj",
+              "RelativeToolTip": "Fleet.Processing\\Fleet.Processing.csproj",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T06:45:36.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Crc16.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Processing\\Crc16.cs",
+              "RelativeDocumentMoniker": "Fleet.Processing\\Crc16.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Processing\\Crc16.cs",
+              "RelativeToolTip": "Fleet.Processing\\Crc16.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T05:00:17.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Code8Parser.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Processing\\Code8Parser.cs",
+              "RelativeDocumentMoniker": "Fleet.Processing\\Code8Parser.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Processing\\Code8Parser.cs",
+              "RelativeToolTip": "Fleet.Processing\\Code8Parser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T05:00:13.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IGpsRepository.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Infrastructure\\IGpsRepository.cs",
+              "RelativeDocumentMoniker": "Fleet.Infrastructure\\IGpsRepository.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Infrastructure\\IGpsRepository.cs",
+              "RelativeToolTip": "Fleet.Infrastructure\\IGpsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T04:59:05.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GpsRepository.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Infrastructure\\GpsRepository.cs",
+              "RelativeDocumentMoniker": "Fleet.Infrastructure\\GpsRepository.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Infrastructure\\GpsRepository.cs",
+              "RelativeToolTip": "Fleet.Infrastructure\\GpsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T04:57:39.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Fleet.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Infrastructure\\Fleet.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Fleet.Infrastructure\\Fleet.Infrastructure.csproj",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Infrastructure\\Fleet.Infrastructure.csproj",
+              "RelativeToolTip": "Fleet.Infrastructure\\Fleet.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T08:56:35.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Fleet.Domain.csproj",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Domain\\Fleet.Domain.csproj",
+              "RelativeDocumentMoniker": "Fleet.Domain\\Fleet.Domain.csproj",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Domain\\Fleet.Domain.csproj",
+              "RelativeToolTip": "Fleet.Domain\\Fleet.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T04:49:13.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AvlRecord.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Domain\\AvlRecord.cs",
+              "RelativeDocumentMoniker": "Fleet.Domain\\AvlRecord.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Domain\\AvlRecord.cs",
+              "RelativeToolTip": "Fleet.Domain\\AvlRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T04:56:21.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Fleet.Api\\Program.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Api\\Program.cs",
+              "RelativeToolTip": "Fleet.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T04:33:02.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Fleet.Api.csproj",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Api\\Fleet.Api.csproj",
+              "RelativeDocumentMoniker": "Fleet.Api\\Fleet.Api.csproj",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Api\\Fleet.Api.csproj",
+              "RelativeToolTip": "Fleet.Api\\Fleet.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T08:56:13.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FleetController.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Api\\Controller\\FleetController.cs",
+              "RelativeDocumentMoniker": "Fleet.Api\\Controller\\FleetController.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Api\\Controller\\FleetController.cs",
+              "RelativeToolTip": "Fleet.Api\\Controller\\FleetController.cs",
+              "ViewState": "AgIAAG4AAAAAzszMzMwHwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T04:55:08.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GpsRecord.cs",
+              "DocumentMoniker": "C:\\Teltonika Device POC\\Fleet.Domain\\GpsRecord.cs",
+              "RelativeDocumentMoniker": "Fleet.Domain\\GpsRecord.cs",
+              "ToolTip": "C:\\Teltonika Device POC\\Fleet.Domain\\GpsRecord.cs",
+              "RelativeToolTip": "Fleet.Domain\\GpsRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T04:49:16.674Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

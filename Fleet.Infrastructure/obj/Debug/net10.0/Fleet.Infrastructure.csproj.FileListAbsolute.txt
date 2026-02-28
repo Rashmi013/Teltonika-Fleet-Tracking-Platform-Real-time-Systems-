@@ -1,0 +1,15 @@
+C:\Teltonika Device POC\Fleet.Infrastructure\bin\Debug\net10.0\Fleet.Infrastructure.deps.json
+C:\Teltonika Device POC\Fleet.Infrastructure\bin\Debug\net10.0\Fleet.Infrastructure.dll
+C:\Teltonika Device POC\Fleet.Infrastructure\bin\Debug\net10.0\Fleet.Infrastructure.pdb
+C:\Teltonika Device POC\Fleet.Infrastructure\bin\Debug\net10.0\Fleet.Domain.dll
+C:\Teltonika Device POC\Fleet.Infrastructure\bin\Debug\net10.0\Fleet.Domain.pdb
+C:\Teltonika Device POC\Fleet.Infrastructure\obj\Debug\net10.0\Fleet.Infrastructure.csproj.AssemblyReference.cache
+C:\Teltonika Device POC\Fleet.Infrastructure\obj\Debug\net10.0\Fleet.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Teltonika Device POC\Fleet.Infrastructure\obj\Debug\net10.0\Fleet.Infrastructure.AssemblyInfoInputs.cache
+C:\Teltonika Device POC\Fleet.Infrastructure\obj\Debug\net10.0\Fleet.Infrastructure.AssemblyInfo.cs
+C:\Teltonika Device POC\Fleet.Infrastructure\obj\Debug\net10.0\Fleet.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Teltonika Device POC\Fleet.Infrastructure\obj\Debug\net10.0\Fleet.In.A9C7F94A.Up2Date
+C:\Teltonika Device POC\Fleet.Infrastructure\obj\Debug\net10.0\Fleet.Infrastructure.dll
+C:\Teltonika Device POC\Fleet.Infrastructure\obj\Debug\net10.0\refint\Fleet.Infrastructure.dll
+C:\Teltonika Device POC\Fleet.Infrastructure\obj\Debug\net10.0\Fleet.Infrastructure.pdb
+C:\Teltonika Device POC\Fleet.Infrastructure\obj\Debug\net10.0\ref\Fleet.Infrastructure.dll

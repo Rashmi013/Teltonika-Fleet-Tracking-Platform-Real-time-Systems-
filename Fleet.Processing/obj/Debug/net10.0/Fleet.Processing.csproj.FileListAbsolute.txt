@@ -1,0 +1,15 @@
+C:\Teltonika Device POC\Fleet.Processing\obj\Debug\net10.0\Fleet.Processing.csproj.AssemblyReference.cache
+C:\Teltonika Device POC\Fleet.Processing\obj\Debug\net10.0\Fleet.Processing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Teltonika Device POC\Fleet.Processing\obj\Debug\net10.0\Fleet.Processing.AssemblyInfoInputs.cache
+C:\Teltonika Device POC\Fleet.Processing\obj\Debug\net10.0\Fleet.Processing.AssemblyInfo.cs
+C:\Teltonika Device POC\Fleet.Processing\obj\Debug\net10.0\Fleet.Processing.csproj.CoreCompileInputs.cache
+C:\Teltonika Device POC\Fleet.Processing\bin\Debug\net10.0\Fleet.Processing.deps.json
+C:\Teltonika Device POC\Fleet.Processing\bin\Debug\net10.0\Fleet.Processing.dll
+C:\Teltonika Device POC\Fleet.Processing\bin\Debug\net10.0\Fleet.Processing.pdb
+C:\Teltonika Device POC\Fleet.Processing\bin\Debug\net10.0\Fleet.Domain.dll
+C:\Teltonika Device POC\Fleet.Processing\bin\Debug\net10.0\Fleet.Domain.pdb
+C:\Teltonika Device POC\Fleet.Processing\obj\Debug\net10.0\Fleet.Pr.616A425C.Up2Date
+C:\Teltonika Device POC\Fleet.Processing\obj\Debug\net10.0\Fleet.Processing.dll
+C:\Teltonika Device POC\Fleet.Processing\obj\Debug\net10.0\refint\Fleet.Processing.dll
+C:\Teltonika Device POC\Fleet.Processing\obj\Debug\net10.0\Fleet.Processing.pdb
+C:\Teltonika Device POC\Fleet.Processing\obj\Debug\net10.0\ref\Fleet.Processing.dll
